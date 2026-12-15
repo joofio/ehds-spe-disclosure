@@ -1,0 +1,7 @@
+decision,value,method
+D1,"('Core', 'Core', 'Core', 'Extended', 'Excluded', 'Core', 'Extended', 'Extended', 'Extended', 'Core', 'Extended', 'Flag', 'Flag', 'Flag', 'Flag', 'Extended', 'Extended', 'Extended', 'Excluded', 'Flag', 'Excluded')","('hotdeck', 'MI')"
+D3,"{'K1': 'M3', 'K2': 'M1', 'K3': 'M3', 'K4': 'M3'}",
+D2,"[0, 0, 1, 0, 2, 2, 1, 1, 2]",
+D2s,4,
+D5s,"(True, True, True, True)",
+D4,pass share 0.500,

@@ -1,0 +1,13 @@
+window,kpi,lines,merged,hospital_only
+W1,K1,7,0,0
+W1,K2,7,0,0
+W1,K3,6,0,0
+W1,K4,6,1,0
+W2,K1,9,0,0
+W2,K2,9,0,0
+W2,K3,8,0,0
+W2,K4,8,0,0
+Wall,K1,9,0,0
+Wall,K2,9,0,0
+Wall,K3,8,0,0
+Wall,K4,8,0,0

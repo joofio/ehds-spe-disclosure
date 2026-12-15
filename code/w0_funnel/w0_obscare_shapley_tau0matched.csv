@@ -1,0 +1,6 @@
+component,shapley_ffr_reduction
+tau,0.06281
+reftau,0.06906
+refsamp,0.00801
+start_frozen,0.18522
+end_all_fixed,0.04533

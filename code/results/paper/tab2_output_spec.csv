@@ -1,0 +1,6 @@
+element,released,rule,attack channel closed,S1 element replaced
+Windows,"Fixed W1 = 2014-2017 (end 2017), W2 = 2018-2021 and Wall = 2014-2021 (end 2021); no yearly, rolling or cumulative-to-date releases",D-a,Years/windows (ch. 4); differencing,Yearly and cumulative-to-date tables of every annual report
+Hospital line,"n rounded to nearest 10; O/E (2 dp); alert and alarm flags; rank tertile; SR (% 1 dp); funnel limits at rounded n. No O, E, CI, z or exact rank",D-b,Derived-statistic inversion (ch. 3); exact counts,"Tab-A (n, O, E, rate, O/E, CI, z, flags, exact rank)"
+Robson groups,"R4 = {1+2, 3+4, 5, 6+7+9+10}: group size % and rate % (1 dp); merge {6+7+9+10} into {5} and {3+4} into {1+2} when n, O or n-O < 10; hospital line only if a merged group still fails",D-c,Small strata (ch. 5),Tab-B R7 counts and rates
+National reference,Per window x KPI x R4 group: size % and rate % (1 dp),D-d,Hospital vs national differencing,Tab-C national R7 cells
+Structure,k = 3 partition labels once; tau^2 to 2 significant digits; no peer-pooled or Global-reference values,D-e,Leave-one-out peer references (ch. 1),Tab-D pooled peer and Global reference cells; Tab-F funnel curves

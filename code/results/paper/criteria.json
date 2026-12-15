@@ -1,0 +1,331 @@
+{
+  "prereg_sha256": "ef942746e6fdd408cc201f8696d8b261f716d5eeef39d633519c863c22101023",
+  "criteria": {
+    "P1": {
+      "value": {
+        "M1": 1269,
+        "M3_cells": 852,
+        "M1_share": 0.008691380933538906,
+        "sensitive": 1966
+      },
+      "rule": "S1 insufficient holds iff M1>=1 or M3>=1 (ObsCare, S1, A3)",
+      "branch": "M1>=1 or M3>=1",
+      "result": "holds",
+      "prediction": "holds; M1 in the tens",
+      "prediction_confirmed": false
+    },
+    "P2": {
+      "value": {
+        "lp_relaxation_full_universe": [
+          {
+            "adversary": "A0",
+            "sensitive": 1966,
+            "lp_determined": "<10",
+            "lp_width_min": 0.0,
+            "lp_width_le2": "<10",
+            "lp_width_median": 464.5,
+            "lp_failed": 0,
+            "seconds": 70
+          },
+          {
+            "adversary": "A3",
+            "sensitive": 1966,
+            "lp_determined": "<10",
+            "lp_width_min": 0.0,
+            "lp_width_le2": "<10",
+            "lp_width_median": 462.0,
+            "lp_failed": 0,
+            "seconds": 94
+          }
+        ],
+        "public_baseline": [
+          {
+            "adversary": "A0",
+            "sensitive_quantities": 1966,
+            "lp_determined": 2,
+            "lp_width_le2": 7,
+            "same_interval_under_public_info_only": 7,
+            "determined_by_public_only": 2
+          }
+        ],
+        "note": "literal rule fails only through quantities whose interval is identical under public information alone (no S2 contribution); sampled MILP audit: all quantities undecided (timeouts), M1=M3=0",
+        "i_all_M1_M3_zero": false,
+        "ii_no_width_le_2": false,
+        "worst_M1": 0,
+        "worst_M3": 0,
+        "n_adversary_rows": 8,
+        "iii_T3_delta_S2": {
+          "CART": -0.023549295774647882,
+          "IM": -0.03943661971830984,
+          "MST": -0.005521126760563367
+        },
+        "iii_ok": true
+      },
+      "rule": "passes iff (i) M1=0 and M3=0 under every adversary, (ii) no sensitive quantity of width <= 2, (iii) T3 amplification < 0.05 for every generator under S2",
+      "result": "fail",
+      "prediction": "passes"
+    },
+    "P3": {
+      "value": {
+        "recall": 1.0,
+        "error": 0.0,
+        "wrong_c1_c3": {},
+        "completeness": 0.005624560581204594
+      },
+      "rule": "recall >= 0.95 and zero wrong conclusions in c1-c3 for every KPI (S2 vs G0)",
+      "result": "pass",
+      "prediction": "passes",
+      "by_type": {
+        "c1": {
+          "reproduced": 34,
+          "wrong": 0,
+          "n": 34
+        },
+        "c2": {
+          "reproduced": 34,
+          "wrong": 0,
+          "n": 34
+        },
+        "c3": {
+          "reproduced": 34,
+          "wrong": 0,
+          "n": 34
+        },
+        "c4": {
+          "reproduced": 1,
+          "wrong": 0,
+          "n": 1
+        },
+        "c5": {
+          "reproduced": 26,
+          "wrong": 0,
+          "n": 26
+        },
+        "c6": {
+          "reproduced": 34,
+          "wrong": 0,
+          "n": 34
+        }
+      }
+    },
+    "P4": {
+      "value": {
+        "IM": {
+          "A_g_comp": 0.0,
+          "A_boot_comp": 0.565,
+          "ratio": 0.0,
+          "passes": false,
+          "per_decision": {
+            "D1": 0.34,
+            "D2": 0.52,
+            "D3": 0.0,
+            "D4": 0.0,
+            "D2s": 0.16,
+            "D4s": 0.0,
+            "D5s": 1.0
+          },
+          "n": 50
+        },
+        "CART": {
+          "A_g_comp": 0.6,
+          "A_boot_comp": 0.565,
+          "ratio": 1.0619469026548674,
+          "passes": true,
+          "per_decision": {
+            "D1": 0.2,
+            "D2": 0.6,
+            "D3": 0.18,
+            "D4": 1.0,
+            "D2s": 0.42,
+            "D4s": 0.18,
+            "D5s": 1.0
+          },
+          "n": 50
+        },
+        "MST": {
+          "A_g_comp": 0.0,
+          "A_boot_comp": 0.565,
+          "ratio": 0.0,
+          "passes": false,
+          "per_decision": {
+            "D1": 0.0,
+            "D2": 0.16,
+            "D3": 0.0,
+            "D4": 0.0,
+            "D2s": 0.04,
+            "D4s": 0.0,
+            "D5s": 1.0
+          },
+          "n": 50
+        },
+        "MSTinf": {
+          "A_g_comp": 0.32,
+          "A_boot_comp": 0.565,
+          "ratio": 0.5663716814159293,
+          "passes": false,
+          "per_decision": {
+            "D1": 0.5,
+            "D2": 0.66,
+            "D3": 0.0,
+            "D4": 0.58,
+            "D2s": 0.36,
+            "D4s": 0.0,
+            "D5s": 1.0
+          },
+          "n": 50
+        }
+      },
+      "A_boot": {
+        "D1": 0.28,
+        "D2": 0.565,
+        "D3": 0.16,
+        "D4": 1.0,
+        "D2s": 0.425,
+        "D4s": 0.545,
+        "D5s": 1.0
+      },
+      "eligible": [
+        "D2",
+        "D4"
+      ],
+      "unstable": [
+        "D1",
+        "D3"
+      ],
+      "rule": "A_g(comp) >= 0.80 x A_boot(comp) over eligible D1-D4 (A_boot >= 0.5)",
+      "prediction": "IM fails, MST fails, CART passes (low confidence), D1 transfers",
+      "result": {
+        "IM": "fail",
+        "CART": "pass",
+        "MST": "fail",
+        "MSTinf": "fail"
+      }
+    },
+    "V1": {
+      "rule": "G-IM must fail P4",
+      "value": {
+        "A_g_comp": 0.0,
+        "A_boot_comp": 0.565,
+        "ratio": 0.0,
+        "passes": false,
+        "per_decision": {
+          "D1": 0.34,
+          "D2": 0.52,
+          "D3": 0.0,
+          "D4": 0.0,
+          "D2s": 0.16,
+          "D4s": 0.0,
+          "D5s": 1.0
+        },
+        "n": 50
+      },
+      "result": "holds"
+    },
+    "P5": {
+      "value": {
+        "IM": {
+          "primary_mia": 0.51307,
+          "attr_advantage_max": 0.05244216336412644,
+          "passes": false
+        },
+        "CART": {
+          "primary_mia": 0.666325,
+          "attr_advantage_max": 0.04159081617052973,
+          "passes": false
+        },
+        "MST": {
+          "primary_mia": 0.514475,
+          "attr_advantage_max": 0.047376860774517915,
+          "passes": true
+        }
+      },
+      "rule": "primary MIA <= 0.60 and attribute-inference advantage <= 0.05",
+      "result": {
+        "IM": "fail",
+        "CART": "fail",
+        "MST": "pass"
+      },
+      "prediction": "IM passes, MST passes, CART fails (MIA)"
+    },
+    "P6": {
+      "value": {
+        "delta": -0.0184788732394366,
+        "lo": -0.04788732394366191,
+        "hi": 0.012183098591549268,
+        "rho_C1": 0.3842816901408452,
+        "rho_C2": 0.9267605633802817,
+        "rho_C1C2": 0.9082816901408449
+      },
+      "rule": "amplification holds iff delta >= 0.05 and lower 95% bound > 0 (S1, G-CART)",
+      "result": "fails",
+      "prediction": "holds (delta 0.05-0.25)",
+      "other_generators": {
+        "CART_S1": -0.0184788732394366,
+        "CART_S2": -0.023549295774647882,
+        "IM_S1": -0.026197183098591523,
+        "IM_S2": -0.03943661971830984,
+        "MST_S1": -0.03543661971830984,
+        "MST_S2": -0.005521126760563367
+      }
+    },
+    "joint_reading": {
+      "c1_fit_for_decisions": false,
+      "generators_passing_both": [],
+      "prediction": "none passes both"
+    },
+    "V3": {
+      "value": {
+        "recall": 1.0,
+        "error": 0.0
+      },
+      "result": "holds"
+    },
+    "V4": {
+      "value": {
+        "V4_share_determined": 1.0
+      },
+      "result": "holds"
+    },
+    "V2": {
+      "value": "...............................                                          [100%]",
+      "result": "holds"
+    }
+  },
+  "s2_milp_followup_post_hoc": {
+    "status": "pilot only",
+    "time_limit_s": 300,
+    "quantities": 24,
+    "decided": 0,
+    "timed_out": 24,
+    "wall_s": 1204,
+    "estimate_8_audits_h": 33,
+    "note": "post-hoc, amendment A2; original P2 field unchanged"
+  },
+  "s2_witness_certificate_post_hoc": {
+    "sample": 300,
+    "A0": {
+      "box6": {
+        "certified": 23,
+        "undecided": 277
+      },
+      "box20": {
+        "certified": 37,
+        "undecided": 263
+      },
+      "box60": {
+        "certified": 41,
+        "undecided": 259,
+        "und_lp_wide_gt20": 250,
+        "und_lp_narrow_le2": 2
+      }
+    },
+    "A3": {
+      "box6": {
+        "certified": 1,
+        "undecided": 299
+      }
+    },
+    "not_run": "A3 box20/60 (interrupted), recipient audits",
+    "note": "undecided != disclosed; original P2 field unchanged"
+  }
+}

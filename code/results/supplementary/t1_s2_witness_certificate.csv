@@ -1,0 +1,5 @@
+audit,box,quantities,sensitive,certified,certified_sensitive,undecided,undecided_sensitive,seconds,und_lp_width_le2,und_lp_width_3_to_20,und_lp_width_gt20,und_lp_width_median
+A0,6.0,300,200,23,18,277,182,0,<10,<10,268,461.0
+A3,6.0,300,200,<10,<10,299,200,0,<10,<10,289,461.0
+A0,20.0,300,200,37,32,263,168,2119,<10,<10,254,461.0
+A0,60.0,300,200,41,36,259,164,3699,<10,<10,250,462.0

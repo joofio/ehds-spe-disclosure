@@ -1,0 +1,41 @@
+# Defaults mirror methods_spec.md Section 10.3, plus Section 12 (PI decisions), E5 and S10.
+# Relative paths are resolved against the code/ directory.
+paths:
+  obscare_csv: data/obscare.csv   # place the ObsCare extract here (not distributed)
+  uci_dir: data/uci_heart
+  cache_dir: ~/.cache/obscare-bench      # patient-level caches and pseudonym map: OUTSIDE OneDrive
+  results_dir: results
+seed: 20261209
+curation: {core_max_missing: 0.05, ext_max_missing: 0.50, flag_max_ratio: 2.0, flag_min_prev: 0.01, ext_flag_min_prev: 0.02}
+features: {set: core, age_bounds: [16, 46], ga_bounds: [22, 43], gravidity_cap: 5, parity_cap: 3, prevcs_cap: 2, bmi_bounds: [14, 60]}
+exclusions: {robson8_recorded: true, ga_delivery_min: 22}
+impute: {hotdeck_strata: parity01, iterative_m: 5}
+distances:
+  energy: {chunk: 2048, cache_max_atoms: 12000}
+  mmd: {bandwidth: median, n_sub: 5000, factors: [0.5, 1.0, 2.0]}
+  sliced: {n_proj: 500}
+  subsample: {max_atoms_exact: 80000, m: 3000, reps: 10}
+clustering: {ks_obscare: [2, 3, 4], ks_synth: [2, 3, 4, 5, 6, 7, 8, 9, 10], min_size: 2, knn_m: 3, common_k: 3}
+consensus: {B: 500, pac_bounds: [0.1, 0.9]}
+riskmodel: {spline_knots: 4, crossfit_folds: 5, s9_min_peer_n: 2000, tol: 1.0e-10, max_iter: 5000}
+benchmark: {z_alert: 1.96, z_alarm: 3.09, winsor: 0.10, robson_strata: R7_no9}
+semisynth: {H: 45, G: 4, tau: 0.05, artefact_prob: 0.5, size_het: [300, 6000], reps: 100, n_jobs: 12, e5c_cells_only: true}
+uci: {n_perm: 9999, boot: 1000}
+dp: {eps: [0.1, 0.3, 1, 3, 10, .inf], draws: 200, delta: 1.0e-6, rff_D: 256}
+e5: {ks_grid_bw: [0.25, 0.5, 1.0, 2.0, 4.0]}
+output: {pseudonymise_hospitals: true, min_cell: 10}
+sharing:
+  eps_grid: [0.1, 0.5, 1, 2, 5, 10]
+  eps_default: 1.0
+  peer_frac: 0.5
+  suppression_k: [5, 10, 20]
+  draws: 50
+  kpi_counts: [1, 2, 3, 4]
+  mia_trials: 4000
+  boot_B: 200
+quick:   # overrides applied by --quick
+  consensus: {B: 20}
+  semisynth: {reps: 3, n_jobs: 4}
+  uci: {n_perm: 199, boot: 50}
+  dp: {draws: 5}
+  sharing: {draws: 3, eps_grid: [1, 10], mia_trials: 300, boot_B: 20, suppression_k: [10]}

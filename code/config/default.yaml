@@ -1,0 +1,24 @@
+# Every constant of methods_spec_ehds.md v1.1 (frozen). Do not tune.
+master_seed: 20261210
+blocks: {T0: 0, T1: 1, T2: 2, T3: 3, RT1: 4, boot_ceiling: 5, MIA: 6, funnel_crn: 9}
+paths:
+  obscare_csv: data/obscare.csv   # not distributed; the scripts read the path from vendor/config/default.yaml
+  cache_dir: ~/.cache/obscare-bench
+  spe_cache: ~/.cache/obscare-bench/spe
+funnel: {B: 2000, levels: [0.95, 0.998]}
+windows: {W1: [2014, 2017], W2: [2018, 2021], Wall: [2014, 2021]}
+release_years: [2016, 2017, 2018, 2019, 2020, 2021]
+sdc: {threshold: 10, nk_n: 2, nk_k: 0.90, p_pct: 0.10, audit_max_rounds: 50}
+ilp: {time_limit_s: 60}
+ckm: {rk_range: 256, d: [-2, -1, 0, 1, 2], p: [0.1, 0.2, 0.4, 0.2, 0.1]}
+r4: {groups: [[0, 1], [2, 3], [4], [5, 6, 7, 8]]}
+t0_power: {tau0_2: 0.0137, ORs: [1.2, 1.4], R: 900}
+cart: {min_samples_leaf: 5, ccp_alpha: 0.0}
+mst: {eps: 1.0, delta: 1.0e-6, rho: 0.0175}
+synth_R: 50
+bootstrap_B: 200
+mia: {hospitals: [H2, H9, H3], random_targets: 10, vulnerable_targets: 10, n_in: 100, n_out: 100, knn_gower: 5}
+d3: {folds: 5, tol_nats: 0.001}
+d4_kappa: 0.80
+P: {p4_ratio: 0.80, p5_auc: 0.60, p5_adv: 0.05, p6_delta: 0.05, p2_delta: 0.05, p3_recall: 0.95}
+rt1: {H: 45, G: 3, R: 10}

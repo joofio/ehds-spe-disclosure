@@ -1,0 +1,11 @@
+adversary,recipient,uncertified,F1,F2,F3,F4,proof_consistent
+A3,,<10,<10,<10,0,<10,False
+A3h,H1,<10,<10,<10,0,<10,False
+A3h,H2,<10,<10,<10,0,<10,False
+A3h,H3,15,<10,13,0,<10,False
+A3h,H4,<10,<10,<10,0,<10,False
+A3h,H5,<10,<10,<10,0,0,True
+A3h,H6,<10,<10,<10,<10,<10,False
+A3h,H7,<10,0,<10,0,<10,False
+A3h,H8,<10,<10,<10,0,<10,False
+A3h,H9,11,<10,<10,<10,<10,False
